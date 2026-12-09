@@ -17,7 +17,7 @@ The classes in this package are intended to be used through the `rzv_model::Base
 
 For preparing the AI model files and converting to the DRP-AI compatible format, please refer to the:
 - [MMPose Model Zoo](https://github.com/open-mmlab/mmpose)
-- [How to convert MMPose models for V2H](https://github.com/renesas-rz/rzv_drp-ai_tvm/blob/main/docs/model_list/how_to_convert/How_to_convert_mmpose_models_V2H.md)
+- [RUHMI MPU DRP-AI3](https://github.com/renesas/ruhmi-mpu-drp-ai3): the models must be compiled with RUHMI MPU DRP-AI3 (see `rzv_model`). The `hand_models` repository has HRNetV2 compile scripts and a tutorial in `compilation/tutorial_model_compilation.md`.
 
 
 ### Basic HRNetV2 model
